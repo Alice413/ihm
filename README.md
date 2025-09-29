@@ -1,4 +1,4 @@
-TP 1 Modélisation IHM
+TP 1 Modélisation IHM - Alice Caradec
 
 - Un besoin utilisateur correspond à ce que l'utilisateur cherche à accomplir lorsqu'il utilise notre service et qu'il interagit avec notre interface. Par exemple, dans le projet Tea Room, l'utilisateur cherche à commander du thé en ligne. L'interface doit donc être pensée pour lui rendre la tâche plus facile, en mettant en avant les boutons "discover our whole selection" et "add to cart" qui sont des boutons primaires.
 
